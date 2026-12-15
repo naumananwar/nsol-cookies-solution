@@ -1,0 +1,19 @@
+.wp-block-nsol-cookies-cookie-declaration,
+.wp-block-nsol-cookies-consent-preferences,
+.wp-block-nsol-cookies-consent-status,
+.wp-block-nsol-cookies-privacy-shortcuts {
+	padding: 20px;
+	background: #f8f9fa;
+	border: 1px dashed #ccc;
+	border-radius: 4px;
+	text-align: center;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.wp-block-nsol-cookies-cookie-declaration::before { content: '\1F36A'; display: block; font-size: 32px; margin-bottom: 8px; }
+.wp-block-nsol-cookies-cookie-declaration::after { content: 'NSOL Cookie Declaration'; display: block; font-size: 14px; color: #666; }
+.wp-block-nsol-cookies-consent-preferences::before { content: '\2699'; display: block; font-size: 32px; margin-bottom: 8px; }
+.wp-block-nsol-cookies-consent-preferences::after { content: 'NSOL Consent Preferences'; display: block; font-size: 14px; color: #666; }
+.wp-block-nsol-cookies-consent-status::before { content: '\2713'; display: block; font-size: 32px; margin-bottom: 8px; }
+.wp-block-nsol-cookies-consent-status::after { content: 'NSOL Consent Status'; display: block; font-size: 14px; color: #666; }
+.wp-block-nsol-cookies-privacy-shortcuts::before { content: '\1F6E1'; display: block; font-size: 32px; margin-bottom: 8px; }
+.wp-block-nsol-cookies-privacy-shortcuts::after { content: 'NSOL Privacy Shortcuts'; display: block; font-size: 14px; color: #666; }

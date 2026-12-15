@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wpml-config>
+	<admin-texts>
+		<key name="nsol_cookies_settings">
+			<key name="general">
+				<key name="enabled" />
+				<key name="position" />
+				<key name="layout" />
+				<key name="consent_mode" />
+				<key name="consent_expiry" />
+				<key name="auto_accept" />
+				<key name="reject_button" />
+				<key name="show_again_tab" />
+				<key name="show_again_position" />
+				<key name="close_on_click_outside" />
+				<key name="privacy_policy_page" />
+				<key name="cookie_policy_page" />
+				<key name="impressum_page" />
+			</key>
+			<key name="texts">
+				<key name="banner_title" />
+				<key name="banner_message" />
+				<key name="accept_all_text" />
+				<key name="decline_all_text" />
+				<key name="settings_text" />
+				<key name="save_settings_text" />
+				<key name="privacy_policy_text" />
+				<key name="cookie_policy_text" />
+				<key name="impressum_text" />
+				<key name="show_again_text" />
+				<key name="preferences_title" />
+				<key name="preferences_description" />
+				<key name="always_active_text" />
+				<key name="cookie_declaration_title" />
+				<key name="consent_history_title" />
+				<key name="consent_withdrawn_text" />
+				<key name="last_updated_text" />
+				<key name="close_text" />
+			</key>
+			<key name="design">
+				<key name="primary_color" />
+				<key name="secondary_color" />
+				<key name="text_color" />
+				<key name="background_color" />
+				<key name="border_color" />
+				<key name="button_accept_bg" />
+				<key name="button_accept_text" />
+				<key name="button_decline_bg" />
+				<key name="button_decline_text" />
+				<key name="button_settings_bg" />
+				<key name="button_settings_text" />
+				<key name="font_family" />
+				<key name="font_size" />
+				<key name="border_radius" />
+				<key name="overlay_opacity" />
+				<key name="animation" />
+				<key name="bar_max_width" />
+				<key name="template" />
+				<key name="dark_mode" />
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>
